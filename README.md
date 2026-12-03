@@ -69,8 +69,10 @@ provides comparable flexibility and user experience, but with **full researcher 
 
 ## 📜 License and Citation
 
-This open-source survey framework and accompanying HTML templates are provided for **academic research and commercial use** under
-the **GPL-3** license.
+This open-source survey framework and accompanying HTML templates are provided for **academic research and commercial use** and dual-licensed under either:
+
+- **GNU General Public License v3.0** ([LICENSE-GPL](LICENSE-GPL) or `GPL-3.0-or-later`)
+- **Mozilla Public License 2.0** ([LICENSE-MPL](LICENSE-MPL) or `MPL-2.0`)
 
 You are free to download and/or fork the project and:
 - **Use** the survey templates in research studies or teaching
